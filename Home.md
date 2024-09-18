@@ -1,35 +1,9 @@
-Welcome to the `mark-ed` wiki!
+Welcome to the wiki of `mark-ed`, a lightweight in-browser editor that supports Markdown formatting, implemented in TypeScript.
 
-## Editor configuration
-```ts
-interface EditorConfig {
-  content: string
-  readonly: boolean
-  tabSize: number
-  hideMarks: boolean
-  keymap: Keymap
-  markdown: Partial<MarkdownParserConfig>
-}
-```
+[Demo](https://doublekekse.dev/mark-ed) \
+[Getting Started](https://github.com/slugcat-dev/mark-ed/wiki/Getting-Started) \
+[Editor Configuration](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration) \
+[Guides](https://github.com/slugcat-dev/mark-ed/wiki/Guides) \
+[API Documentation](https://github.com/slugcat-dev/mark-ed/wiki/API-Documentation)
 
-| Property | Description |
-| --- | --- |
-| `content` | The content the editor should be initialized with |
-| `readonly` | Whether the editor should be editable |
-| `tabSize` | How many spaces a tab character `\t` should represent |
-| `hideMarks` | Toggle if markdown formatting characters should be hidden when not selected, like in Obsidian |
-| `keymap` | See [Customizing keybinds] |
-| `markdown` | See [Markdown parser configuration]
 
-## Customizing keybinds
-***TODO***
-
-## Markdown parser configuration
-```ts
-export interface MarkdownParserConfig {
-  lineGrammar: LineGrammar
-  inlineGrammar: InlineGrammar
-}
-```
-
-***TODO***
