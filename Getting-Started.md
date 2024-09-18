@@ -10,7 +10,7 @@ If you are hosting a static site, you can skip this step and include the package
 ## Set Up the HTML Structure
 ```html
 <!-- This is the element on which the editor will be rendered -->
-<div id="editor"></div>
+<div id="my-editor"></div>
 
 <!-- Code goes here -->
 <script type="module">...</script>
@@ -29,7 +29,9 @@ import { Editor } from 'https://unpkg.com/@slugcat-dev/mark-ed@latest'
 After importing, initialize a new `Editor` instance. You can pass either the editor element's ID or a direct reference as the first argument. Optionally, you can provide additional configuration options as the second argument. For more details, see [Editor Configuration](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration).
 
 ```ts
-const editor = new Editor('editor', {
+const editor = new Editor('my-editor', {
   // Optional editor configuration
+  content: 'Hello, `mark-ed`!',
+  tabSize: 4
 })
 ```
