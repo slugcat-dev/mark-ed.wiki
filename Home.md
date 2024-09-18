@@ -3,12 +3,12 @@ Welcome to the `mark-ed` wiki!
 ## Editor configuration
 ```ts
 interface EditorConfig {
-	content: string
-	readonly: boolean
-	tabSize: number
-	hideMarks: boolean
-	keymap: Keymap
-	markdown: Partial<MarkdownParserConfig>
+  content: string
+  readonly: boolean
+  tabSize: number
+  hideMarks: boolean
+  keymap: Keymap
+  markdown: Partial<MarkdownParserConfig>
 }
 ```
 
@@ -27,8 +27,8 @@ interface EditorConfig {
 ## Markdown parser configuration
 ```ts
 export interface MarkdownParserConfig {
-	lineGrammar: LineGrammar
-	inlineGrammar: InlineGrammar
+  lineGrammar: LineGrammar
+  inlineGrammar: InlineGrammar
 }
 ```
 
