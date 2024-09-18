@@ -1,0 +1,35 @@
+## Installation
+For users working with a bundler (like Vite), start by installing the package from npm:
+
+```sh
+npm install @slugcat-dev/mark-ed
+```
+
+If you are hosting a static site, you can skip this step and include the package via a CDN like [unpkg](https://unpkg.com/) instead.
+
+## Set Up the HTML Structure
+```html
+<!-- This is the element on which the editor will be rendered -->
+<div id="editor"></div>
+
+<!-- Code goes here -->
+<script type="module">...</script>
+```
+
+## Import the Editor
+```ts
+// Import the installed npm package
+import { Editor } from '@slugcat-dev/mark-ed'
+
+// Import from unpkg
+import { Editor } from 'https://unpkg.com/@slugcat-dev/mark-ed@latest'
+```
+
+## Create an Editor Instance
+After importing, initialize a new `Editor` instance. You can pass either the editor element's ID or a direct reference as the first argument. Optionally, you can provide additional configuration options as the second argument. For more details, see [Editor Configuration](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration).
+
+```ts
+const editor = new Editor('editor', {
+  // Optional editor configuration
+})
+```
