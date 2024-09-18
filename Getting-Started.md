@@ -32,6 +32,7 @@ After importing, initialize a new `Editor` instance. You can pass either the edi
 const editor = new Editor('my-editor', {
   // Optional editor configuration
   content: 'Hello, `mark-ed`!',
-  tabSize: 4
+  tabSize: 2,
+  hideMarks: true
 })
 ```
