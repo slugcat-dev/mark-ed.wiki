@@ -4,6 +4,7 @@ Welcome to the wiki of `mark-ed`, a lightweight in-browser editor that supports 
 [Getting Started](https://github.com/slugcat-dev/mark-ed/wiki/Getting-Started) \
 [Editor Configuration](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration) \
 [Guides](https://github.com/slugcat-dev/mark-ed/wiki/Guides) \
+[Styling](https://github.com/slugcat-dev/mark-ed/wiki/Styling) \
 [API Documentation](https://github.com/slugcat-dev/mark-ed/wiki/API-Documentation)
 
 
