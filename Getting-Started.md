@@ -36,3 +36,5 @@ const editor = new Editor('my-editor', {
   hideMarks: true
 })
 ```
+
+Access the content of the editor with `editor.content` and add event listeners to `editor.root`. Refer to the API Documentation for additional information. You can also take a look at the code for the demo in the [`dev`](https://github.com/slugcat-dev/mark-ed/tree/main/dev) directory.
