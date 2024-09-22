@@ -5,7 +5,7 @@ For users working with a bundler (like Vite), start by installing the package fr
 npm install @slugcat-dev/mark-ed
 ```
 
-If you are hosting a static site, you can skip this step and include the package via a CDN like [unpkg](https://unpkg.com/) or [jsDelivr](https://www.jsdelivr.com/) instead.
+If you are hosting a static site, you can skip this step and include the package via a CDN like [jsDelivr](https://www.jsdelivr.com/) or [unpkg](https://unpkg.com/) instead.
 
 ## Set Up the HTML Structure
 ```html
@@ -21,8 +21,8 @@ If you are hosting a static site, you can skip this step and include the package
 // Import the installed npm package
 import { Editor } from '@slugcat-dev/mark-ed'
 
-// Import from unpkg
-import { Editor } from 'https://unpkg.com/@slugcat-dev/mark-ed@latest'
+// Import from jsDelivr
+import { Editor } from 'https://esm.run/@slugcat-dev/mark-ed'
 ```
 
 ## Create an Editor Instance
@@ -32,8 +32,7 @@ After importing, initialize a new `Editor` instance. You can pass either the edi
 const editor = new Editor('my-editor', {
   // Optional editor configuration
   content: 'Hello, `mark-ed`!',
-  tabSize: 2,
-  hideMarks: true
+  tabSize: 2
 })
 ```
 
