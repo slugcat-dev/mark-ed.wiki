@@ -5,7 +5,7 @@ For users working with a bundler (like Vite), start by installing the package fr
 npm install @slugcat-dev/mark-ed
 ```
 
-If you are hosting a static site, you can skip this step and include the package via a CDN like [unpkg](https://unpkg.com/) instead.
+If you are hosting a static site, you can skip this step and include the package via a CDN like [unpkg](https://unpkg.com/) or [jsDelivr](https://www.jsdelivr.com/) instead.
 
 ## Set Up the HTML Structure
 ```html
