@@ -8,11 +8,11 @@ npm install @slugcat-dev/mark-ed
 If you are hosting a static site, you can skip this step and include the package via a CDN like [jsDelivr](https://www.jsdelivr.com/) or [unpkg](https://unpkg.com/) instead.
 
 ## Usage
-First, set up the HTML structure with an element on which the editor will be rendered, and a script tag with `type="module"` for the code. Import the package with the correct code for your setup.
+First, add a simple `<div>` element for the editor, and a `<script>` with `type="module"` for the code. You can either add your code directly to the script tag or put it into an extra file. Import the package with the correct code for your setup.
 
 ```html
+<script type="module" src="my-editor.ts"></script>
 <div id="my-editor"></div>
-<script type="module">...</script>
 ```
 
 ```ts
@@ -21,18 +21,25 @@ import { Editor } from '@slugcat-dev/mark-ed'
 
 // Import from jsDelivr
 import { Editor } from 'https://esm.run/@slugcat-dev/mark-ed'
-
-// Your editor code will go here
 ```
 
-After importing, initialize a new `Editor` instance. You can pass either the editor element's ID or a direct reference as the first argument. Optionally, you can provide additional configuration options as the second argument. For more details, see [Editor Configuration](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration).
+Now, you can initialize a new `Editor` instance. You can pass either the editor element's ID or a reference to the element as the first argument. In addition, you can provide optional configuration options as the second argument. For more details, see [Editor Configuration](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration).
 
 ```ts
+// Create a new Editor instance with optional configuration
 const editor = new Editor('my-editor', {
-  // Optional editor configuration
   content: 'Hello, `mark-ed`!',
   tabSize: 4
 })
 ```
 
-Access the content of the editor with `editor.content` and add event listeners to `editor.root`. Refer to the API Documentation for additional information. You can also take a look at the code for the demo in the [`dev`](https://github.com/slugcat-dev/mark-ed/tree/main/dev) directory.
+**And that's it! Your editor is ready to use.** But you most likely don't want just a fancy editor without later using the content, for example to save it to a database. To access the content of the editor, you can use `editor.content`. Refer to the [API Documentation](https://github.com/slugcat-dev/mark-ed/wiki/API-Documentation) for all available editor properties and methods. You can also take a look at the code for the demo in the [`dev`](https://github.com/slugcat-dev/mark-ed/tree/main/dev) directory.
+
+```ts
+// Log the editor content to the console after the user is done editing
+editor.root.addEventListener('blur', () => {
+  console.log('Editor content:', editor.content)
+})
+```
+
+From here on, you can further customize the editor with [custom keybinds](https://github.com/slugcat-dev/mark-ed/wiki/Guides#custom-keybinds) or [Markdown rules](https://github.com/slugcat-dev/mark-ed/wiki/Guides#custom-markdown-rules). You probably also want to [add some CSS](https://github.com/slugcat-dev/mark-ed/wiki/Styling) to make your editor look better, especially when using `hideMarks: true`.
