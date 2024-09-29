@@ -33,7 +33,10 @@ const editor = new Editor('my-editor', {
 })
 ```
 
-**And that's it! Your editor is ready to use.** But you most likely don't want just a fancy editor without later using the content, for example to save it to a database. To access the content of the editor, you can use `editor.content`. Refer to the [API Documentation](https://github.com/slugcat-dev/mark-ed/wiki/API-Documentation) for all available editor properties and methods. You can also take a look at the code for the demo in the [`dev`](https://github.com/slugcat-dev/mark-ed/tree/main/dev) directory.
+**And that's it! Your editor is ready to use.**
+
+## What's Next?
+You most likely don't want just a fancy editor without later using the content, for example to save it to a database. To access the content of the editor, you can use `editor.content`. Refer to the [API Documentation](https://github.com/slugcat-dev/mark-ed/wiki/API-Documentation) for all available editor properties and methods. You can also take a look at the code for the demo in the [`dev`](https://github.com/slugcat-dev/mark-ed/tree/main/dev) directory.
 
 ```ts
 // Log the editor content to the console after the user is done editing
