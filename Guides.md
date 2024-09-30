@@ -26,9 +26,3 @@ autocapitalize="off"
   color: gray;
 }
 ```
-
-## Customizing Keybinds
-<kbd>T</kbd><kbd>O</kbd><kbd>D</kbd><kbd>O</kbd><kbd>Enter</kbd>
-
-## Custom Markdown Rules
-`TODO`
