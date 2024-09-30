@@ -1,3 +1,17 @@
+## Editor Attributes
+To improove accessibility and control certain browser features like spellcheck, you can add HTML attributes to the editor element. Adjust these as you need.
+
+```ini
+# Accessibility
+role="textbox"
+aria-multiline="true"
+
+# Spellcheck and Autocorrect
+spellcheck="false"
+autocorrect="off"
+autocapitalize="off"
+```
+
 ## Customizing Keybinds
 In this example, we add the functionality to move linse up or down using <kbd>Alt</kbd><kbd>Arrow Up</kbd> and <kbd>Alt</kbd><kbd>Arrow Down</kbd>.
 
@@ -63,14 +77,3 @@ const editor = new Editor('editor', {
   }
 })
 ```
-
-## Recommended attributes for the editor element
-```ini
-role="textbox"
-aria-multiline="true"
-spellcheck="false"
-autocorrect="off"
-autocapitalize="off"
-```
-
-Adjust these as you need.
