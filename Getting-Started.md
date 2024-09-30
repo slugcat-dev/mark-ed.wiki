@@ -45,4 +45,4 @@ editor.root.addEventListener('blur', () => {
 })
 ```
 
-From here on, you can further customize the editor with [custom keybinds](https://github.com/slugcat-dev/mark-ed/wiki/Guides#custom-keybinds) or [Markdown rules](https://github.com/slugcat-dev/mark-ed/wiki/Guides#custom-markdown-rules). You probably also want to [add some CSS](https://github.com/slugcat-dev/mark-ed/wiki/Styling) to make your editor look better, especially when using `hideMarks: true`.
+From here on, you can further customize the editor with [custom keybinds](https://github.com/slugcat-dev/mark-ed/wiki/Custom-Keybinds) or [Markdown rules](https://github.com/slugcat-dev/mark-ed/wiki/Custom-Markdown-Rules). You probably also want to [add some CSS](https://github.com/slugcat-dev/mark-ed/wiki/Styling) to make your editor look better, especially when using `hideMarks: true`.
