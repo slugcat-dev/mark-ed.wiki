@@ -12,6 +12,21 @@ autocorrect="off"
 autocapitalize="off"
 ```
 
+## Placeholder
+`mark-ed` uses a `<div>` element with `contenteditable` under the hood, so there is no native support for adding a placeholder text when the editor is empty, like on a textarea or input. You can fake a placeholder text with some lines of CSS and a `data-placeholder` attribute.
+
+```html
+<div id="editor" data-placeholder="Write something..."></div>
+```
+
+```css
+.md-editor:has(> .md-line:only-child > br:only-child)::before {
+  content: attr(data-placeholder);
+  position: absolute;
+  color: gray;
+}
+```
+
 ## Customizing Keybinds
 In this example, we add the functionality to move linse up or down using <kbd>Alt</kbd><kbd>Arrow Up</kbd> and <kbd>Alt</kbd><kbd>Arrow Down</kbd>.
 
