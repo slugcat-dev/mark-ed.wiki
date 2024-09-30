@@ -1,6 +1,3 @@
-## Using `hideMarks`
-**TODO**
-
 ## Customizing Keybinds
 In this example, we add the functionality to move linse up or down using <kbd>Alt</kbd><kbd>Arrow Up</kbd> and <kbd>Alt</kbd><kbd>Arrow Down</kbd>.
 
