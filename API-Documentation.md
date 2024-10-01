@@ -11,7 +11,7 @@
 
 | Method | Description |
 | --- | --- |
-| `convertIndentation(text: string)` | Convert indentation of a string to spaces or tabs, depending on how the editor is configured. |
+| `convertIndentation(text: string)` | Convert the indentation of the lines in a text to spaces or tabs, depending on how the editor is configured. |
 | `destroy()` | Unregister all event listeners and clean up the editor. |
 | `getNodeOffset(target: Node)` | Get the character offset of a node in the editor. |
 | `getSelection()` | Get the current text selection within the editor.<br>Returns an object with the `start` and `end` positions of the selection, as character offset from the start of the content. |
