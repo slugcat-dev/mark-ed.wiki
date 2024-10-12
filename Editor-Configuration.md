@@ -2,7 +2,7 @@
 |---|---|---|
 | `content` | The content the editor should be initialized with. | `''` |
 | `readonly` | Initialize the editor as readonly. | `false` |
-| `lineWrap` | Wrap lines instead of letting them overflow. | `false` |
+| `lineWrap` | [Wrap lines](https://github.com/slugcat-dev/mark-ed/wiki/Guides#wrap-lines) instead of letting them overflow. | `false` |
 | `tabSize` | The width of a tab character in spaces. | `2` |
 | `indentWithSpaces` | Insert spaces instead of a tab character when pressing tab. | `false` |
 | `convertIndentation` | Convert the indentation of, for example, pasted text. | `true` |
