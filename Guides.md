@@ -49,5 +49,5 @@ On its own, the editor element can not handle content overflow and just adjusts 
 }
 ```
 
-### Line Wrap
+### Wrap Lines
 If you want line wrapping instead of horizontal scrolling for long lines, remove `min-width: max-content;` from the CSS and add `lineWrap: true` to your [editor config](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration).
