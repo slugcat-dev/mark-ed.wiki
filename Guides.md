@@ -26,3 +26,28 @@ autocapitalize="off"
   color: gray;
 }
 ```
+
+## Make The Editor Scrollable
+On its own, the editor element can not handle content overflow and just adjusts its size dynamically to the content. You can wrap the editor element and add some CSS to make it scrollable.
+
+```html
+<div class="editor-wrapper">
+  <div id="editor"></div>
+</div>
+```
+
+```css
+.editor-wrapper {
+  width: 480px;
+  height: 240px;
+  overflow: auto;
+}
+
+.md-editor {
+  min-width: max-content;
+  min-height: 100%;
+}
+```
+
+### Line Wrap
+If you want line wrapping instead of horizontal scrolling for long lines, remove `min-width: max-content;` from the CSS and add `lineWrap: true` to your [editor config](https://github.com/slugcat-dev/mark-ed/wiki/Editor-Configuration).
