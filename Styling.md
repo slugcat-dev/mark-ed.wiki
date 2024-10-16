@@ -26,15 +26,14 @@ This feature automatically hides Markdown syntax where you don't edit, like in O
 ```css
 /* Hide marks, don't use `display: none`, it causes unexpected behaviour */
 .md-hidden {
-  display: inline-block;
-  width: 0;
-  height: 0;
-  overflow: hidden;
+  font-size: 0;
+  line-height: 0;
 }
 
 /* Don't hide code block marks */
 .md-code-block .md-hidden {
-  display: initial;
+  font-size: inherit;
+  line-height: inherit;
 }
 
 /* Hide checkboxes when the checkmark is visible */
@@ -63,22 +62,19 @@ This feature automatically hides Markdown syntax where you don't edit, like in O
 }
 
 /* Add a line to blockquotes when the mark is hidden */
-.md-quote {
-  display: inline-block;
+.md-quote > .md-mark.md-hidden {
+  font-size: inherit;
+  line-height: inherit;
+  color: transparent;
 
-  & > .md-mark.md-hidden {
-    display: initial;
-    color: transparent;
-
-    &::before {
-      content: '';
-      position: absolute;
-      top: -1px;
-      width: 3px;
-      height: calc(100% + 2px);
-      background-color: lightgray;
-      border-radius: .125rem;
-    }
+  &::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    width: 3px;
+    height: calc(100% + 2px);
+    background-color: lightgray;
+    border-radius: .125rem;
   }
 }
 
@@ -99,6 +95,7 @@ This feature automatically hides Markdown syntax where you don't edit, like in O
       width: .875rem;
       height: .875rem;
       margin: 0;
+      cursor: pointer;
     }
   }
 }
