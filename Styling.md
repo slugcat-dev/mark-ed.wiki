@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!WARNING]
 > Be careful with using the `display` and `position` properties, some browsers are very sensitive to these. For example, having an element with `display: inline-block` in a line prevents navigation with the arrow keys in that line in WebKit-based browsers.
 
 ## Basic
