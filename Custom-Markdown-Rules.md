@@ -1,5 +1,3 @@
-[`grammar.ts`](https://github.com/slugcat-dev/mark-ed/blob/main/src/grammar.ts)
-
 ## Grammar
 Markdown is parsed with two different sets of rules ("grammar"): Line grammar for block types like headings and lists, and inline grammar for, well, inline formatting like emphasis or links.
 
