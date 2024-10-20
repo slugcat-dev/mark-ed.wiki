@@ -1,5 +1,3 @@
-[`keymap.ts`](https://github.com/slugcat-dev/mark-ed/blob/main/src/keymap.ts)
-
 The `keymap` object defines custom keybinds, where each keybind is mapped to a handler. The property name defines the key combination, and the value is the function that will be executed when that key combination is pressed.
 
 **Key modifiers:**
