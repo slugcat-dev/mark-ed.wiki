@@ -51,9 +51,6 @@ const editor = new Editor('my-editor', {
 #### `DelimiterRule`
 A delimiter rule can only be used in inline grammar. In combination with the `formatInline` function, any text between a pair of the specified delimiter can be wrapped with a HTML tag.
 
-- `delimter` is a string of allowed delimiter characters
-- `length` is the amout of delimiter characters
-
 ```ts
 import { Editor, formatInline } from '@slugcat-dev/mark-ed'
 
