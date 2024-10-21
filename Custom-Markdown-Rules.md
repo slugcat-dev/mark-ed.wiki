@@ -44,3 +44,34 @@ const editor = new Editor('my-editor', {
 > </details>
 > 
 > This doesn't apply if you want to use the markdown parser as standalone.
+
+#### `ReplaceRule` / `RegexReplaceRule`
+**TODO**
+
+#### `DelimiterRule`
+A delimiter rule can only be used in inline grammar. In combination with the `formatInline` function, any text between a pair of the specified delimiter can be wrapped with a HTML tag.
+
+- `delimter` is a string of allowed delimiter characters
+- `length` is the amout of delimiter characters
+
+```ts
+import { Editor, formatInline } from '@slugcat-dev/mark-ed'
+
+const editor = new Editor('my-editor', {
+  inlineGrammar: {
+    // Format x^2^ as x²
+    Superscript: {
+      delimiter: '^',
+      length: 1,
+      replace: formatInline('sup')
+    },
+
+    // Highlight ==text== or !!text!!
+    Highlight: {
+      delimiter: '=!',
+      length: 2,
+      replace: formatInline('span class="md-highlight"')
+    }
+  }
+})
+```
