@@ -17,7 +17,7 @@
 
 /* Make marks slightly transparent. You can choose any color you like though */
 .md-mark {
-  color: color-mix(in srgb, currentcolor, transparent 50%);
+  color: color-mix(in srgb, currentColor, transparent 50%);
 }
 ```
 
